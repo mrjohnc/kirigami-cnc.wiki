@@ -2,10 +2,10 @@ Welcome to the kirigami-cnc wiki!
 
 This is a very early version of Kirigami CNC, everything is a bodge job
 
-==Bill of materials==
+# Bill of materials
 All printed parts can be printed in PLA, ABS or any other common material
 
-===Printed parts===
+## Printed parts
 * 1 x baseplate
 * 1 x ring
 * 1 x blade holder
@@ -16,29 +16,30 @@ All printed parts can be printed in PLA, ABS or any other common material
 * 2 x bearing clip part 1
 * 2 x bearing clip part 2
 
-===Bolts===
+## Bolts
 ?? x ?? 3M bolts
 ?? x 3M hexagonal nut
 
-===Knife===
+## Knife
 ??? sections from Snap Off Blades 8 Points Standard Fit
 
-===Tools===
+## Tools
 * Sharp craft knife
 * Drill
 * 3M Allen key
 
-==Construction==
+# Construction
 
-===Attaching knife===
-====Parts====
+## Attaching knife
+### Parts
 * 1 x blade holder printed part
 * 1 x 3M nut
 * 1 x ?? 3M bolt
 
-====Steps====
-# Push the 3M nut into the hole in the blade holder
-# Push knife blade into the gap in the part until the end of the blade is level with the line on the bottom of the print. # Screw the ?? 3M bolt into the hole until the knife is held tightly
+### Steps
+1. Push the 3M nut into the hole in the blade holder
+2. Push knife blade into the gap in the part until the end of the blade is level with the line on the bottom of the print.
+3. Screw the ?? 3M bolt into the hole until the knife is held tightly
 
 
 
